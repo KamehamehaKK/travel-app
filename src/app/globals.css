@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap');
+
+@layer base {
+  body {
+    @apply bg-[#fff8f6] text-on-surface font-sans antialiased;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-on-primary rounded-xl font-bold shadow-md
+           hover:brightness-90 transition-all active:scale-95 duration-150;
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  .chip-pill {
+    @apply snap-start shrink-0 flex items-center gap-2 px-6 py-3 rounded-full
+           active:scale-95 transition-transform;
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 700;
+  }
+
+  .chip-active {
+    @apply bg-primary-container text-on-primary-container shadow-card;
+  }
+
+  .chip-inactive {
+    @apply bg-surface-container-low text-on-surface-variant
+           hover:bg-surface-container-high transition-colors;
+  }
+
+  .card-img {
+    @apply relative overflow-hidden shadow-card cursor-pointer;
+    border-radius: 24px;
+  }
+
+  .card-surface {
+    @apply bg-surface-container-lowest rounded-2xl p-6 shadow-card-lg;
+  }
+
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
